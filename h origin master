@@ -1,0 +1,23 @@
+[33mcommit f4cf01cbb47436af964490c85ceea0f0bf173e4e[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;32mmain[m[33m)[m
+Author: raminlord GitHub <reslami1360@gmail.com>
+Date:   Wed Oct 1 15:17:21 2025 +0330
+
+    commit 02
+
+[33mcommit ca456ad5798f50ef84e98178fda8d84682db9b4e[m
+Author: raminlord GitHub <reslami1360@gmail.com>
+Date:   Wed Oct 1 15:11:15 2025 +0330
+
+    Remove node_modules from Git
+
+[33mcommit 5efa74490a5272d0e68c4484a19cf422dfdbb4f3[m
+Author: raminlord GitHub <reslami1360@gmail.com>
+Date:   Wed Oct 1 15:10:02 2025 +0330
+
+    Add .gitignore
+
+[33mcommit 4a8713a4c6e04044808fef83e286321d313bba42[m
+Author: raminlord GitHub <reslami1360@gmail.com>
+Date:   Wed Oct 1 15:02:07 2025 +0330
+
+    first commit
